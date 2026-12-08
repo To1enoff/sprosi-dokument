@@ -1,0 +1,4 @@
+streamlit==1.68.0
+PyMuPDF==1.28.2
+python-dotenv==1.2.4
+snowballstemmer==3.2.1
